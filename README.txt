@@ -78,14 +78,14 @@ py -3.13 app.py new-order --customer 1 --items 1:1,2:2 --region Москва --s
 Команда выведет номер созданного заказа. Его можно открыть так:
 
 ```powershell
-py -3.13 app.py order ORD-2026-0003
+py -3.13 app.py order ORD-2026-000046
 ```
 
 Номер нового заказа зависит от текущего содержимого базы. Статус можно менять только по допустимой последовательности, например:
 
 ```powershell
-py -3.13 app.py set-status ORD-2026-0003 paid
-py -3.13 app.py set-status ORD-2026-0003 processing
+py -3.13 app.py set-status ORD-2026-000046 paid
+py -3.13 app.py set-status ORD-2026-000046 processing
 ```
 
 При создании заказа проверяется наличие товара на складе. Если товара недостаточно, операция не создаёт заказ и не меняет остатки. Статусы переводятся по правилам: `new → paid` или `cancelled`; `paid → processing` или `cancelled`; `processing → shipped` или `cancelled`; `shipped → delivered`.
