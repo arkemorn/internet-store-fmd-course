@@ -1,0 +1,2835 @@
+{
+  "format_version": 1,
+  "currency": "RUB",
+  "money_unit": "kopecks",
+  "orders": [
+    {
+      "order_id": 1,
+      "order_no": "ORD-2026-0001",
+      "customer_id": 20,
+      "ordered_at": "2026-07-09T12:45:00+00:00",
+      "status": "shipped",
+      "shipping_region": "Новосибирск",
+      "shipping_cents": 0,
+      "total_cents": 802000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 1,
+          "order_id": 1,
+          "product_id": 14,
+          "quantity": 3,
+          "unit_price_cents": 68000,
+          "discount_cents": 0,
+          "line_total_cents": 204000
+        },
+        {
+          "item_id": 2,
+          "order_id": 1,
+          "product_id": 15,
+          "quantity": 2,
+          "unit_price_cents": 299000,
+          "discount_cents": 0,
+          "line_total_cents": 598000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 1,
+          "order_id": 1,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0001",
+          "amount_cents": 802000,
+          "status": "succeeded",
+          "paid_at": "2026-07-09T12:49:00+00:00"
+        }
+      ],
+      "shipment": {
+        "shipment_id": 1,
+        "order_id": 1,
+        "carrier": "DemoPost",
+        "tracking_no": "TRK-000001",
+        "status": "in_transit",
+        "shipped_at": "2026-07-10T12:45:00+00:00",
+        "delivered_at": null
+      },
+      "status_history": [
+        {
+          "event_id": 1,
+          "order_id": 1,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-07-09T12:45:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 2,
+          "order_id": 1,
+          "old_status": "new",
+          "new_status": "shipped",
+          "changed_at": "2026-07-09T15:00:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 2,
+      "order_no": "ORD-2026-0002",
+      "customer_id": 1,
+      "ordered_at": "2026-04-23T20:24:00+00:00",
+      "status": "shipped",
+      "shipping_region": "Самара",
+      "shipping_cents": 0,
+      "total_cents": 1032100,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 3,
+          "order_id": 2,
+          "product_id": 8,
+          "quantity": 3,
+          "unit_price_cents": 115000,
+          "discount_cents": 0,
+          "line_total_cents": 345000
+        },
+        {
+          "item_id": 4,
+          "order_id": 2,
+          "product_id": 15,
+          "quantity": 2,
+          "unit_price_cents": 299000,
+          "discount_cents": 0,
+          "line_total_cents": 598000
+        },
+        {
+          "item_id": 5,
+          "order_id": 2,
+          "product_id": 16,
+          "quantity": 1,
+          "unit_price_cents": 99000,
+          "discount_cents": 9900,
+          "line_total_cents": 89100
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 2,
+          "order_id": 2,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0002",
+          "amount_cents": 1032100,
+          "status": "succeeded",
+          "paid_at": "2026-04-23T20:28:00+00:00"
+        }
+      ],
+      "shipment": {
+        "shipment_id": 2,
+        "order_id": 2,
+        "carrier": "DemoPost",
+        "tracking_no": "TRK-000002",
+        "status": "in_transit",
+        "shipped_at": "2026-04-24T20:24:00+00:00",
+        "delivered_at": null
+      },
+      "status_history": [
+        {
+          "event_id": 3,
+          "order_id": 2,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-04-23T20:24:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 4,
+          "order_id": 2,
+          "old_status": "new",
+          "new_status": "shipped",
+          "changed_at": "2026-04-23T22:34:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 3,
+      "order_no": "ORD-2026-0003",
+      "customer_id": 19,
+      "ordered_at": "2026-07-05T23:40:00+00:00",
+      "status": "delivered",
+      "shipping_region": "Москва",
+      "shipping_cents": 0,
+      "total_cents": 54000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 6,
+          "order_id": 3,
+          "product_id": 13,
+          "quantity": 1,
+          "unit_price_cents": 54000,
+          "discount_cents": 0,
+          "line_total_cents": 54000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 3,
+          "order_id": 3,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0003",
+          "amount_cents": 54000,
+          "status": "succeeded",
+          "paid_at": "2026-07-05T23:44:00+00:00"
+        }
+      ],
+      "shipment": {
+        "shipment_id": 3,
+        "order_id": 3,
+        "carrier": "DemoPost",
+        "tracking_no": "TRK-000003",
+        "status": "delivered",
+        "shipped_at": "2026-07-06T23:40:00+00:00",
+        "delivered_at": "2026-07-08T23:40:00+00:00"
+      },
+      "status_history": [
+        {
+          "event_id": 5,
+          "order_id": 3,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-07-05T23:40:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 6,
+          "order_id": 3,
+          "old_status": "new",
+          "new_status": "delivered",
+          "changed_at": "2026-07-06T01:02:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 4,
+      "order_no": "ORD-2026-0004",
+      "customer_id": 4,
+      "ordered_at": "2026-04-03T10:29:00+00:00",
+      "status": "processing",
+      "shipping_region": "Казань",
+      "shipping_cents": 0,
+      "total_cents": 78000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 7,
+          "order_id": 4,
+          "product_id": 9,
+          "quantity": 1,
+          "unit_price_cents": 78000,
+          "discount_cents": 0,
+          "line_total_cents": 78000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 4,
+          "order_id": 4,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0004",
+          "amount_cents": 78000,
+          "status": "succeeded",
+          "paid_at": "2026-04-03T10:33:00+00:00"
+        }
+      ],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 7,
+          "order_id": 4,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-04-03T10:29:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 8,
+          "order_id": 4,
+          "old_status": "new",
+          "new_status": "processing",
+          "changed_at": "2026-04-03T12:07:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 5,
+      "order_no": "ORD-2026-0005",
+      "customer_id": 16,
+      "ordered_at": "2026-06-07T10:42:00+00:00",
+      "status": "paid",
+      "shipping_region": "Екатеринбург",
+      "shipping_cents": 0,
+      "total_cents": 267300,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 8,
+          "order_id": 5,
+          "product_id": 16,
+          "quantity": 3,
+          "unit_price_cents": 99000,
+          "discount_cents": 29700,
+          "line_total_cents": 267300
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 5,
+          "order_id": 5,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0005",
+          "amount_cents": 267300,
+          "status": "succeeded",
+          "paid_at": "2026-06-07T10:46:00+00:00"
+        }
+      ],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 9,
+          "order_id": 5,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-06-07T10:42:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 10,
+          "order_id": 5,
+          "old_status": "new",
+          "new_status": "paid",
+          "changed_at": "2026-06-07T11:19:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 6,
+      "order_no": "ORD-2026-0006",
+      "customer_id": 14,
+      "ordered_at": "2026-10-20T19:00:00+00:00",
+      "status": "new",
+      "shipping_region": "Новосибирск",
+      "shipping_cents": 0,
+      "total_cents": 89100,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 9,
+          "order_id": 6,
+          "product_id": 16,
+          "quantity": 1,
+          "unit_price_cents": 99000,
+          "discount_cents": 9900,
+          "line_total_cents": 89100
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 6,
+          "order_id": 6,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-PEND-0006",
+          "amount_cents": 89100,
+          "status": "pending",
+          "paid_at": null
+        }
+      ],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 11,
+          "order_id": 6,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-10-20T19:00:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        }
+      ]
+    },
+    {
+      "order_id": 7,
+      "order_no": "ORD-2026-0007",
+      "customer_id": 4,
+      "ordered_at": "2026-06-26T02:10:00+00:00",
+      "status": "cancelled",
+      "shipping_region": "Самара",
+      "shipping_cents": 0,
+      "total_cents": 642000,
+      "canceled_at": "2026-06-26T04:10:00+00:00",
+      "items": [
+        {
+          "item_id": 10,
+          "order_id": 7,
+          "product_id": 10,
+          "quantity": 3,
+          "unit_price_cents": 35000,
+          "discount_cents": 0,
+          "line_total_cents": 105000
+        },
+        {
+          "item_id": 11,
+          "order_id": 7,
+          "product_id": 4,
+          "quantity": 3,
+          "unit_price_cents": 179000,
+          "discount_cents": 0,
+          "line_total_cents": 537000
+        }
+      ],
+      "payments": [],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 12,
+          "order_id": 7,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-06-26T02:10:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 13,
+          "order_id": 7,
+          "old_status": "new",
+          "new_status": "cancelled",
+          "changed_at": "2026-06-26T02:23:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 8,
+      "order_no": "ORD-2026-0008",
+      "customer_id": 20,
+      "ordered_at": "2026-05-01T05:49:00+00:00",
+      "status": "paid",
+      "shipping_region": "Москва",
+      "shipping_cents": 0,
+      "total_cents": 1189500,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 12,
+          "order_id": 8,
+          "product_id": 15,
+          "quantity": 3,
+          "unit_price_cents": 299000,
+          "discount_cents": 0,
+          "line_total_cents": 897000
+        },
+        {
+          "item_id": 13,
+          "order_id": 8,
+          "product_id": 16,
+          "quantity": 2,
+          "unit_price_cents": 99000,
+          "discount_cents": 0,
+          "line_total_cents": 198000
+        },
+        {
+          "item_id": 14,
+          "order_id": 8,
+          "product_id": 10,
+          "quantity": 3,
+          "unit_price_cents": 35000,
+          "discount_cents": 10500,
+          "line_total_cents": 94500
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 7,
+          "order_id": 8,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0008",
+          "amount_cents": 1189500,
+          "status": "succeeded",
+          "paid_at": "2026-05-01T05:53:00+00:00"
+        }
+      ],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 14,
+          "order_id": 8,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-05-01T05:49:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 15,
+          "order_id": 8,
+          "old_status": "new",
+          "new_status": "paid",
+          "changed_at": "2026-05-01T08:45:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 9,
+      "order_no": "ORD-2026-0009",
+      "customer_id": 10,
+      "ordered_at": "2026-06-04T02:07:00+00:00",
+      "status": "paid",
+      "shipping_region": "Казань",
+      "shipping_cents": 0,
+      "total_cents": 690000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 15,
+          "order_id": 9,
+          "product_id": 9,
+          "quantity": 1,
+          "unit_price_cents": 78000,
+          "discount_cents": 0,
+          "line_total_cents": 78000
+        },
+        {
+          "item_id": 16,
+          "order_id": 9,
+          "product_id": 8,
+          "quantity": 3,
+          "unit_price_cents": 115000,
+          "discount_cents": 0,
+          "line_total_cents": 345000
+        },
+        {
+          "item_id": 17,
+          "order_id": 9,
+          "product_id": 2,
+          "quantity": 3,
+          "unit_price_cents": 89000,
+          "discount_cents": 0,
+          "line_total_cents": 267000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 8,
+          "order_id": 9,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-FAIL-0009",
+          "amount_cents": 690000,
+          "status": "failed",
+          "paid_at": null
+        },
+        {
+          "payment_id": 9,
+          "order_id": 9,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0009",
+          "amount_cents": 690000,
+          "status": "succeeded",
+          "paid_at": "2026-06-04T02:11:00+00:00"
+        }
+      ],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 16,
+          "order_id": 9,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-06-04T02:07:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 17,
+          "order_id": 9,
+          "old_status": "new",
+          "new_status": "paid",
+          "changed_at": "2026-06-04T04:46:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 10,
+      "order_no": "ORD-2026-0010",
+      "customer_id": 17,
+      "ordered_at": "2026-04-21T01:29:00+00:00",
+      "status": "shipped",
+      "shipping_region": "Екатеринбург",
+      "shipping_cents": 0,
+      "total_cents": 268200,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 18,
+          "order_id": 10,
+          "product_id": 7,
+          "quantity": 2,
+          "unit_price_cents": 149000,
+          "discount_cents": 29800,
+          "line_total_cents": 268200
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 10,
+          "order_id": 10,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0010",
+          "amount_cents": 268200,
+          "status": "succeeded",
+          "paid_at": "2026-04-21T01:33:00+00:00"
+        }
+      ],
+      "shipment": {
+        "shipment_id": 4,
+        "order_id": 10,
+        "carrier": "DemoPost",
+        "tracking_no": "TRK-000010",
+        "status": "in_transit",
+        "shipped_at": "2026-04-22T01:29:00+00:00",
+        "delivered_at": null
+      },
+      "status_history": [
+        {
+          "event_id": 18,
+          "order_id": 10,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-04-21T01:29:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 19,
+          "order_id": 10,
+          "old_status": "new",
+          "new_status": "shipped",
+          "changed_at": "2026-04-21T02:27:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 11,
+      "order_no": "ORD-2026-0011",
+      "customer_id": 6,
+      "ordered_at": "2026-09-17T18:33:00+00:00",
+      "status": "delivered",
+      "shipping_region": "Новосибирск",
+      "shipping_cents": 0,
+      "total_cents": 1852000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 19,
+          "order_id": 11,
+          "product_id": 6,
+          "quantity": 2,
+          "unit_price_cents": 329000,
+          "discount_cents": 0,
+          "line_total_cents": 658000
+        },
+        {
+          "item_id": 20,
+          "order_id": 11,
+          "product_id": 5,
+          "quantity": 3,
+          "unit_price_cents": 99000,
+          "discount_cents": 0,
+          "line_total_cents": 297000
+        },
+        {
+          "item_id": 21,
+          "order_id": 11,
+          "product_id": 15,
+          "quantity": 3,
+          "unit_price_cents": 299000,
+          "discount_cents": 0,
+          "line_total_cents": 897000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 11,
+          "order_id": 11,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0011",
+          "amount_cents": 1852000,
+          "status": "succeeded",
+          "paid_at": "2026-09-17T18:37:00+00:00"
+        }
+      ],
+      "shipment": {
+        "shipment_id": 5,
+        "order_id": 11,
+        "carrier": "DemoPost",
+        "tracking_no": "TRK-000011",
+        "status": "delivered",
+        "shipped_at": "2026-09-18T18:33:00+00:00",
+        "delivered_at": "2026-09-20T18:33:00+00:00"
+      },
+      "status_history": [
+        {
+          "event_id": 20,
+          "order_id": 11,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-09-17T18:33:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 21,
+          "order_id": 11,
+          "old_status": "new",
+          "new_status": "delivered",
+          "changed_at": "2026-09-17T19:05:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 12,
+      "order_no": "ORD-2026-0012",
+      "customer_id": 18,
+      "ordered_at": "2026-10-21T21:17:00+00:00",
+      "status": "delivered",
+      "shipping_region": "Самара",
+      "shipping_cents": 0,
+      "total_cents": 754000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 22,
+          "order_id": 12,
+          "product_id": 9,
+          "quantity": 2,
+          "unit_price_cents": 78000,
+          "discount_cents": 0,
+          "line_total_cents": 156000
+        },
+        {
+          "item_id": 23,
+          "order_id": 12,
+          "product_id": 15,
+          "quantity": 2,
+          "unit_price_cents": 299000,
+          "discount_cents": 0,
+          "line_total_cents": 598000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 12,
+          "order_id": 12,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0012",
+          "amount_cents": 754000,
+          "status": "succeeded",
+          "paid_at": "2026-10-21T21:21:00+00:00"
+        }
+      ],
+      "shipment": {
+        "shipment_id": 6,
+        "order_id": 12,
+        "carrier": "DemoPost",
+        "tracking_no": "TRK-000012",
+        "status": "delivered",
+        "shipped_at": "2026-10-22T21:17:00+00:00",
+        "delivered_at": "2026-10-24T21:17:00+00:00"
+      },
+      "status_history": [
+        {
+          "event_id": 22,
+          "order_id": 12,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-10-21T21:17:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 23,
+          "order_id": 12,
+          "old_status": "new",
+          "new_status": "delivered",
+          "changed_at": "2026-10-21T22:08:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 13,
+      "order_no": "ORD-2026-0013",
+      "customer_id": 22,
+      "ordered_at": "2026-05-13T14:25:00+00:00",
+      "status": "processing",
+      "shipping_region": null,
+      "shipping_cents": 0,
+      "total_cents": 115000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 24,
+          "order_id": 13,
+          "product_id": 8,
+          "quantity": 1,
+          "unit_price_cents": 115000,
+          "discount_cents": 0,
+          "line_total_cents": 115000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 13,
+          "order_id": 13,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0013",
+          "amount_cents": 115000,
+          "status": "succeeded",
+          "paid_at": "2026-05-13T14:29:00+00:00"
+        }
+      ],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 24,
+          "order_id": 13,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-05-13T14:25:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 25,
+          "order_id": 13,
+          "old_status": "new",
+          "new_status": "processing",
+          "changed_at": "2026-05-13T15:13:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 14,
+      "order_no": "ORD-2026-0014",
+      "customer_id": 8,
+      "ordered_at": "2026-06-01T07:38:00+00:00",
+      "status": "cancelled",
+      "shipping_region": "Казань",
+      "shipping_cents": 0,
+      "total_cents": 592000,
+      "canceled_at": "2026-06-01T09:38:00+00:00",
+      "items": [
+        {
+          "item_id": 25,
+          "order_id": 14,
+          "product_id": 9,
+          "quantity": 3,
+          "unit_price_cents": 78000,
+          "discount_cents": 0,
+          "line_total_cents": 234000
+        },
+        {
+          "item_id": 26,
+          "order_id": 14,
+          "product_id": 4,
+          "quantity": 2,
+          "unit_price_cents": 179000,
+          "discount_cents": 0,
+          "line_total_cents": 358000
+        }
+      ],
+      "payments": [],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 26,
+          "order_id": 14,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-06-01T07:38:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 27,
+          "order_id": 14,
+          "old_status": "new",
+          "new_status": "cancelled",
+          "changed_at": "2026-06-01T07:48:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 15,
+      "order_no": "ORD-2026-0015",
+      "customer_id": 5,
+      "ordered_at": "2026-09-21T08:09:00+00:00",
+      "status": "cancelled",
+      "shipping_region": "Екатеринбург",
+      "shipping_cents": 0,
+      "total_cents": 564000,
+      "canceled_at": "2026-09-21T10:09:00+00:00",
+      "items": [
+        {
+          "item_id": 27,
+          "order_id": 15,
+          "product_id": 12,
+          "quantity": 3,
+          "unit_price_cents": 62000,
+          "discount_cents": 0,
+          "line_total_cents": 186000
+        },
+        {
+          "item_id": 28,
+          "order_id": 15,
+          "product_id": 11,
+          "quantity": 2,
+          "unit_price_cents": 210000,
+          "discount_cents": 42000,
+          "line_total_cents": 378000
+        }
+      ],
+      "payments": [],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 28,
+          "order_id": 15,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-09-21T08:09:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 29,
+          "order_id": 15,
+          "old_status": "new",
+          "new_status": "cancelled",
+          "changed_at": "2026-09-21T10:33:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 16,
+      "order_no": "ORD-2026-0016",
+      "customer_id": 25,
+      "ordered_at": "2026-07-01T07:38:00+00:00",
+      "status": "processing",
+      "shipping_region": "Новосибирск",
+      "shipping_cents": 0,
+      "total_cents": 1374300,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 29,
+          "order_id": 16,
+          "product_id": 11,
+          "quantity": 1,
+          "unit_price_cents": 210000,
+          "discount_cents": 0,
+          "line_total_cents": 210000
+        },
+        {
+          "item_id": 30,
+          "order_id": 16,
+          "product_id": 5,
+          "quantity": 3,
+          "unit_price_cents": 99000,
+          "discount_cents": 29700,
+          "line_total_cents": 267300
+        },
+        {
+          "item_id": 31,
+          "order_id": 16,
+          "product_id": 15,
+          "quantity": 3,
+          "unit_price_cents": 299000,
+          "discount_cents": 0,
+          "line_total_cents": 897000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 14,
+          "order_id": 16,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0016",
+          "amount_cents": 1374300,
+          "status": "succeeded",
+          "paid_at": "2026-07-01T07:42:00+00:00"
+        }
+      ],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 30,
+          "order_id": 16,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-07-01T07:38:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 31,
+          "order_id": 16,
+          "old_status": "new",
+          "new_status": "processing",
+          "changed_at": "2026-07-01T08:49:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 17,
+      "order_no": "ORD-2026-0017",
+      "customer_id": 15,
+      "ordered_at": "2026-06-13T14:29:00+00:00",
+      "status": "cancelled",
+      "shipping_region": "Самара",
+      "shipping_cents": 0,
+      "total_cents": 1104000,
+      "canceled_at": "2026-06-13T16:29:00+00:00",
+      "items": [
+        {
+          "item_id": 32,
+          "order_id": 17,
+          "product_id": 4,
+          "quantity": 1,
+          "unit_price_cents": 179000,
+          "discount_cents": 0,
+          "line_total_cents": 179000
+        },
+        {
+          "item_id": 33,
+          "order_id": 17,
+          "product_id": 2,
+          "quantity": 3,
+          "unit_price_cents": 89000,
+          "discount_cents": 0,
+          "line_total_cents": 267000
+        },
+        {
+          "item_id": 34,
+          "order_id": 17,
+          "product_id": 6,
+          "quantity": 2,
+          "unit_price_cents": 329000,
+          "discount_cents": 0,
+          "line_total_cents": 658000
+        }
+      ],
+      "payments": [],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 32,
+          "order_id": 17,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-06-13T14:29:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 33,
+          "order_id": 17,
+          "old_status": "new",
+          "new_status": "cancelled",
+          "changed_at": "2026-06-13T14:36:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 18,
+      "order_no": "ORD-2026-0018",
+      "customer_id": 16,
+      "ordered_at": "2026-07-09T08:07:00+00:00",
+      "status": "delivered",
+      "shipping_region": "Москва",
+      "shipping_cents": 0,
+      "total_cents": 929000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 35,
+          "order_id": 18,
+          "product_id": 4,
+          "quantity": 2,
+          "unit_price_cents": 179000,
+          "discount_cents": 0,
+          "line_total_cents": 358000
+        },
+        {
+          "item_id": 36,
+          "order_id": 18,
+          "product_id": 12,
+          "quantity": 2,
+          "unit_price_cents": 62000,
+          "discount_cents": 0,
+          "line_total_cents": 124000
+        },
+        {
+          "item_id": 37,
+          "order_id": 18,
+          "product_id": 7,
+          "quantity": 3,
+          "unit_price_cents": 149000,
+          "discount_cents": 0,
+          "line_total_cents": 447000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 15,
+          "order_id": 18,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-FAIL-0018",
+          "amount_cents": 929000,
+          "status": "failed",
+          "paid_at": null
+        },
+        {
+          "payment_id": 16,
+          "order_id": 18,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0018",
+          "amount_cents": 929000,
+          "status": "succeeded",
+          "paid_at": "2026-07-09T08:11:00+00:00"
+        }
+      ],
+      "shipment": {
+        "shipment_id": 7,
+        "order_id": 18,
+        "carrier": "DemoPost",
+        "tracking_no": "TRK-000018",
+        "status": "delivered",
+        "shipped_at": "2026-07-10T08:07:00+00:00",
+        "delivered_at": "2026-07-12T08:07:00+00:00"
+      },
+      "status_history": [
+        {
+          "event_id": 34,
+          "order_id": 18,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-07-09T08:07:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 35,
+          "order_id": 18,
+          "old_status": "new",
+          "new_status": "delivered",
+          "changed_at": "2026-07-09T10:57:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 19,
+      "order_no": "ORD-2026-0019",
+      "customer_id": 2,
+      "ordered_at": "2026-07-02T18:38:00+00:00",
+      "status": "processing",
+      "shipping_region": "Казань",
+      "shipping_cents": 0,
+      "total_cents": 156000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 38,
+          "order_id": 19,
+          "product_id": 9,
+          "quantity": 2,
+          "unit_price_cents": 78000,
+          "discount_cents": 0,
+          "line_total_cents": 156000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 17,
+          "order_id": 19,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0019",
+          "amount_cents": 156000,
+          "status": "succeeded",
+          "paid_at": "2026-07-02T18:42:00+00:00"
+        }
+      ],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 36,
+          "order_id": 19,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-07-02T18:38:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 37,
+          "order_id": 19,
+          "old_status": "new",
+          "new_status": "processing",
+          "changed_at": "2026-07-02T21:01:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 20,
+      "order_no": "ORD-2026-0020",
+      "customer_id": 16,
+      "ordered_at": "2026-04-10T20:59:00+00:00",
+      "status": "processing",
+      "shipping_region": "Екатеринбург",
+      "shipping_cents": 0,
+      "total_cents": 306000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 39,
+          "order_id": 20,
+          "product_id": 13,
+          "quantity": 2,
+          "unit_price_cents": 54000,
+          "discount_cents": 0,
+          "line_total_cents": 108000
+        },
+        {
+          "item_id": 40,
+          "order_id": 20,
+          "product_id": 5,
+          "quantity": 2,
+          "unit_price_cents": 99000,
+          "discount_cents": 0,
+          "line_total_cents": 198000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 18,
+          "order_id": 20,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0020",
+          "amount_cents": 306000,
+          "status": "succeeded",
+          "paid_at": "2026-04-10T21:03:00+00:00"
+        }
+      ],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 38,
+          "order_id": 20,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-04-10T20:59:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 39,
+          "order_id": 20,
+          "old_status": "new",
+          "new_status": "processing",
+          "changed_at": "2026-04-10T21:49:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 21,
+      "order_no": "ORD-2026-0021",
+      "customer_id": 8,
+      "ordered_at": "2026-06-21T23:08:00+00:00",
+      "status": "new",
+      "shipping_region": "Новосибирск",
+      "shipping_cents": 0,
+      "total_cents": 143000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 41,
+          "order_id": 21,
+          "product_id": 10,
+          "quantity": 1,
+          "unit_price_cents": 35000,
+          "discount_cents": 0,
+          "line_total_cents": 35000
+        },
+        {
+          "item_id": 42,
+          "order_id": 21,
+          "product_id": 13,
+          "quantity": 2,
+          "unit_price_cents": 54000,
+          "discount_cents": 0,
+          "line_total_cents": 108000
+        }
+      ],
+      "payments": [],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 40,
+          "order_id": 21,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-06-21T23:08:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        }
+      ]
+    },
+    {
+      "order_id": 22,
+      "order_no": "ORD-2026-0022",
+      "customer_id": 11,
+      "ordered_at": "2026-01-02T07:45:00+00:00",
+      "status": "paid",
+      "shipping_region": "Самара",
+      "shipping_cents": 0,
+      "total_cents": 179000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 43,
+          "order_id": 22,
+          "product_id": 4,
+          "quantity": 1,
+          "unit_price_cents": 179000,
+          "discount_cents": 0,
+          "line_total_cents": 179000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 19,
+          "order_id": 22,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0022",
+          "amount_cents": 179000,
+          "status": "succeeded",
+          "paid_at": "2026-01-02T07:49:00+00:00"
+        }
+      ],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 41,
+          "order_id": 22,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-01-02T07:45:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 42,
+          "order_id": 22,
+          "old_status": "new",
+          "new_status": "paid",
+          "changed_at": "2026-01-02T09:45:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 23,
+      "order_no": "ORD-2026-0023",
+      "customer_id": 11,
+      "ordered_at": "2026-09-21T06:40:00+00:00",
+      "status": "paid",
+      "shipping_region": "Москва",
+      "shipping_cents": 0,
+      "total_cents": 171000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 44,
+          "order_id": 23,
+          "product_id": 10,
+          "quantity": 2,
+          "unit_price_cents": 35000,
+          "discount_cents": 7000,
+          "line_total_cents": 63000
+        },
+        {
+          "item_id": 45,
+          "order_id": 23,
+          "product_id": 13,
+          "quantity": 2,
+          "unit_price_cents": 54000,
+          "discount_cents": 0,
+          "line_total_cents": 108000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 20,
+          "order_id": 23,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0023",
+          "amount_cents": 171000,
+          "status": "succeeded",
+          "paid_at": "2026-09-21T06:44:00+00:00"
+        }
+      ],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 43,
+          "order_id": 23,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-09-21T06:40:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 44,
+          "order_id": 23,
+          "old_status": "new",
+          "new_status": "paid",
+          "changed_at": "2026-09-21T06:43:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 24,
+      "order_no": "ORD-2026-0024",
+      "customer_id": 15,
+      "ordered_at": "2026-03-14T03:24:00+00:00",
+      "status": "new",
+      "shipping_region": "Казань",
+      "shipping_cents": 0,
+      "total_cents": 322200,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 46,
+          "order_id": 24,
+          "product_id": 2,
+          "quantity": 2,
+          "unit_price_cents": 89000,
+          "discount_cents": 17800,
+          "line_total_cents": 160200
+        },
+        {
+          "item_id": 47,
+          "order_id": 24,
+          "product_id": 13,
+          "quantity": 3,
+          "unit_price_cents": 54000,
+          "discount_cents": 0,
+          "line_total_cents": 162000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 21,
+          "order_id": 24,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-PEND-0024",
+          "amount_cents": 322200,
+          "status": "pending",
+          "paid_at": null
+        }
+      ],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 45,
+          "order_id": 24,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-03-14T03:24:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        }
+      ]
+    },
+    {
+      "order_id": 25,
+      "order_no": "ORD-2026-0025",
+      "customer_id": 16,
+      "ordered_at": "2026-10-03T11:30:00+00:00",
+      "status": "shipped",
+      "shipping_region": "Екатеринбург",
+      "shipping_cents": 0,
+      "total_cents": 473000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 48,
+          "order_id": 25,
+          "product_id": 8,
+          "quantity": 1,
+          "unit_price_cents": 115000,
+          "discount_cents": 0,
+          "line_total_cents": 115000
+        },
+        {
+          "item_id": 49,
+          "order_id": 25,
+          "product_id": 4,
+          "quantity": 2,
+          "unit_price_cents": 179000,
+          "discount_cents": 0,
+          "line_total_cents": 358000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 22,
+          "order_id": 25,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0025",
+          "amount_cents": 473000,
+          "status": "succeeded",
+          "paid_at": "2026-10-03T11:34:00+00:00"
+        }
+      ],
+      "shipment": {
+        "shipment_id": 8,
+        "order_id": 25,
+        "carrier": "DemoPost",
+        "tracking_no": "TRK-000025",
+        "status": "in_transit",
+        "shipped_at": "2026-10-04T11:30:00+00:00",
+        "delivered_at": null
+      },
+      "status_history": [
+        {
+          "event_id": 46,
+          "order_id": 25,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-10-03T11:30:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 47,
+          "order_id": 25,
+          "old_status": "new",
+          "new_status": "shipped",
+          "changed_at": "2026-10-03T12:33:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 26,
+      "order_no": "ORD-2026-0026",
+      "customer_id": 13,
+      "ordered_at": "2026-01-04T14:02:00+00:00",
+      "status": "shipped",
+      "shipping_region": null,
+      "shipping_cents": 0,
+      "total_cents": 420000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 50,
+          "order_id": 26,
+          "product_id": 11,
+          "quantity": 2,
+          "unit_price_cents": 210000,
+          "discount_cents": 0,
+          "line_total_cents": 420000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 23,
+          "order_id": 26,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0026",
+          "amount_cents": 420000,
+          "status": "succeeded",
+          "paid_at": "2026-01-04T14:06:00+00:00"
+        }
+      ],
+      "shipment": {
+        "shipment_id": 9,
+        "order_id": 26,
+        "carrier": "DemoPost",
+        "tracking_no": "TRK-000026",
+        "status": "in_transit",
+        "shipped_at": "2026-01-05T14:02:00+00:00",
+        "delivered_at": null
+      },
+      "status_history": [
+        {
+          "event_id": 48,
+          "order_id": 26,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-01-04T14:02:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 49,
+          "order_id": 26,
+          "old_status": "new",
+          "new_status": "shipped",
+          "changed_at": "2026-01-04T16:34:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 27,
+      "order_no": "ORD-2026-0027",
+      "customer_id": 6,
+      "ordered_at": "2026-09-03T01:07:00+00:00",
+      "status": "shipped",
+      "shipping_region": "Самара",
+      "shipping_cents": 0,
+      "total_cents": 348300,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 51,
+          "order_id": 27,
+          "product_id": 1,
+          "quantity": 3,
+          "unit_price_cents": 129000,
+          "discount_cents": 38700,
+          "line_total_cents": 348300
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 24,
+          "order_id": 27,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-FAIL-0027",
+          "amount_cents": 348300,
+          "status": "failed",
+          "paid_at": null
+        },
+        {
+          "payment_id": 25,
+          "order_id": 27,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0027",
+          "amount_cents": 348300,
+          "status": "succeeded",
+          "paid_at": "2026-09-03T01:11:00+00:00"
+        }
+      ],
+      "shipment": {
+        "shipment_id": 10,
+        "order_id": 27,
+        "carrier": "DemoPost",
+        "tracking_no": "TRK-000027",
+        "status": "in_transit",
+        "shipped_at": "2026-09-04T01:07:00+00:00",
+        "delivered_at": null
+      },
+      "status_history": [
+        {
+          "event_id": 50,
+          "order_id": 27,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-09-03T01:07:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 51,
+          "order_id": 27,
+          "old_status": "new",
+          "new_status": "shipped",
+          "changed_at": "2026-09-03T03:31:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 28,
+      "order_no": "ORD-2026-0028",
+      "customer_id": 13,
+      "ordered_at": "2026-05-09T05:50:00+00:00",
+      "status": "paid",
+      "shipping_region": "Москва",
+      "shipping_cents": 0,
+      "total_cents": 416000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 52,
+          "order_id": 28,
+          "product_id": 2,
+          "quantity": 3,
+          "unit_price_cents": 89000,
+          "discount_cents": 0,
+          "line_total_cents": 267000
+        },
+        {
+          "item_id": 53,
+          "order_id": 28,
+          "product_id": 7,
+          "quantity": 1,
+          "unit_price_cents": 149000,
+          "discount_cents": 0,
+          "line_total_cents": 149000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 26,
+          "order_id": 28,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0028",
+          "amount_cents": 416000,
+          "status": "succeeded",
+          "paid_at": "2026-05-09T05:54:00+00:00"
+        }
+      ],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 52,
+          "order_id": 28,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-05-09T05:50:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 53,
+          "order_id": 28,
+          "old_status": "new",
+          "new_status": "paid",
+          "changed_at": "2026-05-09T06:37:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 29,
+      "order_no": "ORD-2026-0029",
+      "customer_id": 18,
+      "ordered_at": "2026-03-02T03:01:00+00:00",
+      "status": "delivered",
+      "shipping_region": "Казань",
+      "shipping_cents": 0,
+      "total_cents": 1344000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 54,
+          "order_id": 29,
+          "product_id": 15,
+          "quantity": 3,
+          "unit_price_cents": 299000,
+          "discount_cents": 0,
+          "line_total_cents": 897000
+        },
+        {
+          "item_id": 55,
+          "order_id": 29,
+          "product_id": 7,
+          "quantity": 3,
+          "unit_price_cents": 149000,
+          "discount_cents": 0,
+          "line_total_cents": 447000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 27,
+          "order_id": 29,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0029",
+          "amount_cents": 1344000,
+          "status": "succeeded",
+          "paid_at": "2026-03-02T03:05:00+00:00"
+        }
+      ],
+      "shipment": {
+        "shipment_id": 11,
+        "order_id": 29,
+        "carrier": "DemoPost",
+        "tracking_no": "TRK-000029",
+        "status": "delivered",
+        "shipped_at": "2026-03-03T03:01:00+00:00",
+        "delivered_at": "2026-03-05T03:01:00+00:00"
+      },
+      "status_history": [
+        {
+          "event_id": 54,
+          "order_id": 29,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-03-02T03:01:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 55,
+          "order_id": 29,
+          "old_status": "new",
+          "new_status": "delivered",
+          "changed_at": "2026-03-02T03:38:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 30,
+      "order_no": "ORD-2026-0030",
+      "customer_id": 1,
+      "ordered_at": "2026-10-11T01:36:00+00:00",
+      "status": "processing",
+      "shipping_region": "Екатеринбург",
+      "shipping_cents": 0,
+      "total_cents": 150000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 56,
+          "order_id": 30,
+          "product_id": 10,
+          "quantity": 1,
+          "unit_price_cents": 35000,
+          "discount_cents": 0,
+          "line_total_cents": 35000
+        },
+        {
+          "item_id": 57,
+          "order_id": 30,
+          "product_id": 8,
+          "quantity": 1,
+          "unit_price_cents": 115000,
+          "discount_cents": 0,
+          "line_total_cents": 115000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 28,
+          "order_id": 30,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0030",
+          "amount_cents": 150000,
+          "status": "succeeded",
+          "paid_at": "2026-10-11T01:40:00+00:00"
+        }
+      ],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 56,
+          "order_id": 30,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-10-11T01:36:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 57,
+          "order_id": 30,
+          "old_status": "new",
+          "new_status": "processing",
+          "changed_at": "2026-10-11T04:34:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 31,
+      "order_no": "ORD-2026-0031",
+      "customer_id": 15,
+      "ordered_at": "2026-01-04T00:31:00+00:00",
+      "status": "cancelled",
+      "shipping_region": "Новосибирск",
+      "shipping_cents": 0,
+      "total_cents": 178000,
+      "canceled_at": "2026-01-04T02:31:00+00:00",
+      "items": [
+        {
+          "item_id": 58,
+          "order_id": 31,
+          "product_id": 2,
+          "quantity": 2,
+          "unit_price_cents": 89000,
+          "discount_cents": 0,
+          "line_total_cents": 178000
+        }
+      ],
+      "payments": [],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 58,
+          "order_id": 31,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-01-04T00:31:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 59,
+          "order_id": 31,
+          "old_status": "new",
+          "new_status": "cancelled",
+          "changed_at": "2026-01-04T02:25:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 32,
+      "order_no": "ORD-2026-0032",
+      "customer_id": 8,
+      "ordered_at": "2026-05-05T00:02:00+00:00",
+      "status": "delivered",
+      "shipping_region": "Самара",
+      "shipping_cents": 0,
+      "total_cents": 897400,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 59,
+          "order_id": 32,
+          "product_id": 6,
+          "quantity": 2,
+          "unit_price_cents": 329000,
+          "discount_cents": 0,
+          "line_total_cents": 658000
+        },
+        {
+          "item_id": 60,
+          "order_id": 32,
+          "product_id": 16,
+          "quantity": 1,
+          "unit_price_cents": 99000,
+          "discount_cents": 0,
+          "line_total_cents": 99000
+        },
+        {
+          "item_id": 61,
+          "order_id": 32,
+          "product_id": 9,
+          "quantity": 2,
+          "unit_price_cents": 78000,
+          "discount_cents": 15600,
+          "line_total_cents": 140400
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 29,
+          "order_id": 32,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0032",
+          "amount_cents": 897400,
+          "status": "succeeded",
+          "paid_at": "2026-05-05T00:06:00+00:00"
+        }
+      ],
+      "shipment": {
+        "shipment_id": 12,
+        "order_id": 32,
+        "carrier": "DemoPost",
+        "tracking_no": "TRK-000032",
+        "status": "delivered",
+        "shipped_at": "2026-05-06T00:02:00+00:00",
+        "delivered_at": "2026-05-08T00:02:00+00:00"
+      },
+      "status_history": [
+        {
+          "event_id": 60,
+          "order_id": 32,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-05-05T00:02:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 61,
+          "order_id": 32,
+          "old_status": "new",
+          "new_status": "delivered",
+          "changed_at": "2026-05-05T01:04:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 33,
+      "order_no": "ORD-2026-0033",
+      "customer_id": 18,
+      "ordered_at": "2026-01-05T02:50:00+00:00",
+      "status": "cancelled",
+      "shipping_region": "Москва",
+      "shipping_cents": 0,
+      "total_cents": 156000,
+      "canceled_at": "2026-01-05T04:50:00+00:00",
+      "items": [
+        {
+          "item_id": 62,
+          "order_id": 33,
+          "product_id": 9,
+          "quantity": 2,
+          "unit_price_cents": 78000,
+          "discount_cents": 0,
+          "line_total_cents": 156000
+        }
+      ],
+      "payments": [],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 62,
+          "order_id": 33,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-01-05T02:50:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 63,
+          "order_id": 33,
+          "old_status": "new",
+          "new_status": "cancelled",
+          "changed_at": "2026-01-05T03:51:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 34,
+      "order_no": "ORD-2026-0034",
+      "customer_id": 24,
+      "ordered_at": "2026-10-14T02:25:00+00:00",
+      "status": "shipped",
+      "shipping_region": "Казань",
+      "shipping_cents": 0,
+      "total_cents": 822000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 63,
+          "order_id": 34,
+          "product_id": 16,
+          "quantity": 3,
+          "unit_price_cents": 99000,
+          "discount_cents": 0,
+          "line_total_cents": 297000
+        },
+        {
+          "item_id": 64,
+          "order_id": 34,
+          "product_id": 10,
+          "quantity": 1,
+          "unit_price_cents": 35000,
+          "discount_cents": 0,
+          "line_total_cents": 35000
+        },
+        {
+          "item_id": 65,
+          "order_id": 34,
+          "product_id": 3,
+          "quantity": 2,
+          "unit_price_cents": 245000,
+          "discount_cents": 0,
+          "line_total_cents": 490000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 30,
+          "order_id": 34,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0034",
+          "amount_cents": 822000,
+          "status": "succeeded",
+          "paid_at": "2026-10-14T02:29:00+00:00"
+        }
+      ],
+      "shipment": {
+        "shipment_id": 13,
+        "order_id": 34,
+        "carrier": "DemoPost",
+        "tracking_no": "TRK-000034",
+        "status": "in_transit",
+        "shipped_at": "2026-10-15T02:25:00+00:00",
+        "delivered_at": null
+      },
+      "status_history": [
+        {
+          "event_id": 64,
+          "order_id": 34,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-10-14T02:25:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 65,
+          "order_id": 34,
+          "old_status": "new",
+          "new_status": "shipped",
+          "changed_at": "2026-10-14T04:37:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 35,
+      "order_no": "ORD-2026-0035",
+      "customer_id": 16,
+      "ordered_at": "2026-07-09T22:25:00+00:00",
+      "status": "paid",
+      "shipping_region": "Екатеринбург",
+      "shipping_cents": 0,
+      "total_cents": 198000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 66,
+          "order_id": 35,
+          "product_id": 5,
+          "quantity": 2,
+          "unit_price_cents": 99000,
+          "discount_cents": 0,
+          "line_total_cents": 198000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 31,
+          "order_id": 35,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0035",
+          "amount_cents": 198000,
+          "status": "succeeded",
+          "paid_at": "2026-07-09T22:29:00+00:00"
+        }
+      ],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 66,
+          "order_id": 35,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-07-09T22:25:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 67,
+          "order_id": 35,
+          "old_status": "new",
+          "new_status": "paid",
+          "changed_at": "2026-07-10T00:18:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 36,
+      "order_no": "ORD-2026-0036",
+      "customer_id": 9,
+      "ordered_at": "2026-05-20T15:24:00+00:00",
+      "status": "cancelled",
+      "shipping_region": "Новосибирск",
+      "shipping_cents": 0,
+      "total_cents": 672000,
+      "canceled_at": "2026-05-20T17:24:00+00:00",
+      "items": [
+        {
+          "item_id": 67,
+          "order_id": 36,
+          "product_id": 1,
+          "quantity": 2,
+          "unit_price_cents": 129000,
+          "discount_cents": 0,
+          "line_total_cents": 258000
+        },
+        {
+          "item_id": 68,
+          "order_id": 36,
+          "product_id": 11,
+          "quantity": 1,
+          "unit_price_cents": 210000,
+          "discount_cents": 0,
+          "line_total_cents": 210000
+        },
+        {
+          "item_id": 69,
+          "order_id": 36,
+          "product_id": 14,
+          "quantity": 3,
+          "unit_price_cents": 68000,
+          "discount_cents": 0,
+          "line_total_cents": 204000
+        }
+      ],
+      "payments": [],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 68,
+          "order_id": 36,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-05-20T15:24:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 69,
+          "order_id": 36,
+          "old_status": "new",
+          "new_status": "cancelled",
+          "changed_at": "2026-05-20T16:28:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 37,
+      "order_no": "ORD-2026-0037",
+      "customer_id": 17,
+      "ordered_at": "2026-09-07T16:50:00+00:00",
+      "status": "new",
+      "shipping_region": "Самара",
+      "shipping_cents": 0,
+      "total_cents": 804200,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 70,
+          "order_id": 37,
+          "product_id": 2,
+          "quantity": 1,
+          "unit_price_cents": 89000,
+          "discount_cents": 0,
+          "line_total_cents": 89000
+        },
+        {
+          "item_id": 71,
+          "order_id": 37,
+          "product_id": 4,
+          "quantity": 3,
+          "unit_price_cents": 179000,
+          "discount_cents": 0,
+          "line_total_cents": 537000
+        },
+        {
+          "item_id": 72,
+          "order_id": 37,
+          "product_id": 5,
+          "quantity": 2,
+          "unit_price_cents": 99000,
+          "discount_cents": 19800,
+          "line_total_cents": 178200
+        }
+      ],
+      "payments": [],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 70,
+          "order_id": 37,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-09-07T16:50:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        }
+      ]
+    },
+    {
+      "order_id": 38,
+      "order_no": "ORD-2026-0038",
+      "customer_id": 11,
+      "ordered_at": "2026-05-04T07:29:00+00:00",
+      "status": "new",
+      "shipping_region": "Москва",
+      "shipping_cents": 0,
+      "total_cents": 630000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 73,
+          "order_id": 38,
+          "product_id": 11,
+          "quantity": 3,
+          "unit_price_cents": 210000,
+          "discount_cents": 0,
+          "line_total_cents": 630000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 32,
+          "order_id": 38,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-PEND-0038",
+          "amount_cents": 630000,
+          "status": "pending",
+          "paid_at": null
+        }
+      ],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 71,
+          "order_id": 38,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-05-04T07:29:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        }
+      ]
+    },
+    {
+      "order_id": 39,
+      "order_no": "ORD-2026-0039",
+      "customer_id": 22,
+      "ordered_at": "2026-03-18T02:50:00+00:00",
+      "status": "processing",
+      "shipping_region": null,
+      "shipping_cents": 0,
+      "total_cents": 178000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 74,
+          "order_id": 39,
+          "product_id": 2,
+          "quantity": 2,
+          "unit_price_cents": 89000,
+          "discount_cents": 0,
+          "line_total_cents": 178000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 33,
+          "order_id": 39,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0039",
+          "amount_cents": 178000,
+          "status": "succeeded",
+          "paid_at": "2026-03-18T02:54:00+00:00"
+        }
+      ],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 72,
+          "order_id": 39,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-03-18T02:50:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 73,
+          "order_id": 39,
+          "old_status": "new",
+          "new_status": "processing",
+          "changed_at": "2026-03-18T03:04:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 40,
+      "order_no": "ORD-2026-0040",
+      "customer_id": 13,
+      "ordered_at": "2026-10-23T04:20:00+00:00",
+      "status": "paid",
+      "shipping_region": "Екатеринбург",
+      "shipping_cents": 0,
+      "total_cents": 447000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 75,
+          "order_id": 40,
+          "product_id": 7,
+          "quantity": 3,
+          "unit_price_cents": 149000,
+          "discount_cents": 0,
+          "line_total_cents": 447000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 34,
+          "order_id": 40,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0040",
+          "amount_cents": 447000,
+          "status": "succeeded",
+          "paid_at": "2026-10-23T04:24:00+00:00"
+        }
+      ],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 74,
+          "order_id": 40,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-10-23T04:20:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 75,
+          "order_id": 40,
+          "old_status": "new",
+          "new_status": "paid",
+          "changed_at": "2026-10-23T05:42:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 41,
+      "order_no": "ORD-2026-0041",
+      "customer_id": 21,
+      "ordered_at": "2026-05-10T13:38:00+00:00",
+      "status": "cancelled",
+      "shipping_region": "Новосибирск",
+      "shipping_cents": 0,
+      "total_cents": 891000,
+      "canceled_at": "2026-05-10T15:38:00+00:00",
+      "items": [
+        {
+          "item_id": 76,
+          "order_id": 41,
+          "product_id": 13,
+          "quantity": 3,
+          "unit_price_cents": 54000,
+          "discount_cents": 0,
+          "line_total_cents": 162000
+        },
+        {
+          "item_id": 77,
+          "order_id": 41,
+          "product_id": 11,
+          "quantity": 3,
+          "unit_price_cents": 210000,
+          "discount_cents": 0,
+          "line_total_cents": 630000
+        },
+        {
+          "item_id": 78,
+          "order_id": 41,
+          "product_id": 16,
+          "quantity": 1,
+          "unit_price_cents": 99000,
+          "discount_cents": 0,
+          "line_total_cents": 99000
+        }
+      ],
+      "payments": [],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 76,
+          "order_id": 41,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-05-10T13:38:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 77,
+          "order_id": 41,
+          "old_status": "new",
+          "new_status": "cancelled",
+          "changed_at": "2026-05-10T13:50:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 42,
+      "order_no": "ORD-2026-0042",
+      "customer_id": 7,
+      "ordered_at": "2026-10-13T16:01:00+00:00",
+      "status": "shipped",
+      "shipping_region": "Самара",
+      "shipping_cents": 0,
+      "total_cents": 399500,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 79,
+          "order_id": 42,
+          "product_id": 4,
+          "quantity": 1,
+          "unit_price_cents": 179000,
+          "discount_cents": 0,
+          "line_total_cents": 179000
+        },
+        {
+          "item_id": 80,
+          "order_id": 42,
+          "product_id": 3,
+          "quantity": 1,
+          "unit_price_cents": 245000,
+          "discount_cents": 24500,
+          "line_total_cents": 220500
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 35,
+          "order_id": 42,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0042",
+          "amount_cents": 399500,
+          "status": "succeeded",
+          "paid_at": "2026-10-13T16:05:00+00:00"
+        }
+      ],
+      "shipment": {
+        "shipment_id": 14,
+        "order_id": 42,
+        "carrier": "DemoPost",
+        "tracking_no": "TRK-000042",
+        "status": "in_transit",
+        "shipped_at": "2026-10-14T16:01:00+00:00",
+        "delivered_at": null
+      },
+      "status_history": [
+        {
+          "event_id": 78,
+          "order_id": 42,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-10-13T16:01:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 79,
+          "order_id": 42,
+          "old_status": "new",
+          "new_status": "shipped",
+          "changed_at": "2026-10-13T17:01:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 43,
+      "order_no": "ORD-2026-0043",
+      "customer_id": 19,
+      "ordered_at": "2026-07-28T05:54:00+00:00",
+      "status": "processing",
+      "shipping_region": "Москва",
+      "shipping_cents": 0,
+      "total_cents": 662800,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 81,
+          "order_id": 43,
+          "product_id": 7,
+          "quantity": 3,
+          "unit_price_cents": 149000,
+          "discount_cents": 0,
+          "line_total_cents": 447000
+        },
+        {
+          "item_id": 82,
+          "order_id": 43,
+          "product_id": 10,
+          "quantity": 2,
+          "unit_price_cents": 35000,
+          "discount_cents": 0,
+          "line_total_cents": 70000
+        },
+        {
+          "item_id": 83,
+          "order_id": 43,
+          "product_id": 13,
+          "quantity": 3,
+          "unit_price_cents": 54000,
+          "discount_cents": 16200,
+          "line_total_cents": 145800
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 36,
+          "order_id": 43,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0043",
+          "amount_cents": 662800,
+          "status": "succeeded",
+          "paid_at": "2026-07-28T05:58:00+00:00"
+        }
+      ],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 80,
+          "order_id": 43,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-07-28T05:54:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 81,
+          "order_id": 43,
+          "old_status": "new",
+          "new_status": "processing",
+          "changed_at": "2026-07-28T07:40:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 44,
+      "order_no": "ORD-2026-0044",
+      "customer_id": 10,
+      "ordered_at": "2026-02-21T00:42:00+00:00",
+      "status": "paid",
+      "shipping_region": "Казань",
+      "shipping_cents": 0,
+      "total_cents": 453300,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 84,
+          "order_id": 44,
+          "product_id": 12,
+          "quantity": 3,
+          "unit_price_cents": 62000,
+          "discount_cents": 0,
+          "line_total_cents": 186000
+        },
+        {
+          "item_id": 85,
+          "order_id": 44,
+          "product_id": 5,
+          "quantity": 3,
+          "unit_price_cents": 99000,
+          "discount_cents": 29700,
+          "line_total_cents": 267300
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 37,
+          "order_id": 44,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0044",
+          "amount_cents": 453300,
+          "status": "succeeded",
+          "paid_at": "2026-02-21T00:46:00+00:00"
+        }
+      ],
+      "shipment": null,
+      "status_history": [
+        {
+          "event_id": 82,
+          "order_id": 44,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-02-21T00:42:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 83,
+          "order_id": 44,
+          "old_status": "new",
+          "new_status": "paid",
+          "changed_at": "2026-02-21T01:45:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    },
+    {
+      "order_id": 45,
+      "order_no": "ORD-2026-0045",
+      "customer_id": 10,
+      "ordered_at": "2026-01-05T21:34:00+00:00",
+      "status": "delivered",
+      "shipping_region": "Екатеринбург",
+      "shipping_cents": 0,
+      "total_cents": 639000,
+      "canceled_at": null,
+      "items": [
+        {
+          "item_id": 86,
+          "order_id": 45,
+          "product_id": 13,
+          "quantity": 3,
+          "unit_price_cents": 54000,
+          "discount_cents": 0,
+          "line_total_cents": 162000
+        },
+        {
+          "item_id": 87,
+          "order_id": 45,
+          "product_id": 4,
+          "quantity": 1,
+          "unit_price_cents": 179000,
+          "discount_cents": 0,
+          "line_total_cents": 179000
+        },
+        {
+          "item_id": 88,
+          "order_id": 45,
+          "product_id": 7,
+          "quantity": 2,
+          "unit_price_cents": 149000,
+          "discount_cents": 0,
+          "line_total_cents": 298000
+        }
+      ],
+      "payments": [
+        {
+          "payment_id": 38,
+          "order_id": 45,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-FAIL-0045",
+          "amount_cents": 639000,
+          "status": "failed",
+          "paid_at": null
+        },
+        {
+          "payment_id": 39,
+          "order_id": 45,
+          "provider": "DemoPay",
+          "external_payment_id": "PAY-OK-0045",
+          "amount_cents": 639000,
+          "status": "succeeded",
+          "paid_at": "2026-01-05T21:38:00+00:00"
+        }
+      ],
+      "shipment": {
+        "shipment_id": 15,
+        "order_id": 45,
+        "carrier": "DemoPost",
+        "tracking_no": "TRK-000045",
+        "status": "delivered",
+        "shipped_at": "2026-01-06T21:34:00+00:00",
+        "delivered_at": "2026-01-08T21:34:00+00:00"
+      },
+      "status_history": [
+        {
+          "event_id": 84,
+          "order_id": 45,
+          "old_status": null,
+          "new_status": "new",
+          "changed_at": "2026-01-05T21:34:00+00:00",
+          "actor": "seed",
+          "reason": "Оформление заказа"
+        },
+        {
+          "event_id": 85,
+          "order_id": 45,
+          "old_status": "new",
+          "new_status": "delivered",
+          "changed_at": "2026-01-05T23:15:00+00:00",
+          "actor": "seed",
+          "reason": "Синтетический переход статуса"
+        }
+      ]
+    }
+  ]
+}

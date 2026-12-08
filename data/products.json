@@ -1,0 +1,164 @@
+[
+  {
+    "product_id": 1,
+    "item_no": "SKU-001",
+    "title": "Лампа настольная",
+    "group": "Дом",
+    "price_rub": "1290.00",
+    "available": 21,
+    "enabled": true
+  },
+  {
+    "product_id": 2,
+    "item_no": "SKU-002",
+    "title": "Термокружка",
+    "group": "Дом",
+    "price_rub": "890.00",
+    "available": 22,
+    "enabled": true
+  },
+  {
+    "product_id": 3,
+    "item_no": "SKU-003",
+    "title": "Полка настенная",
+    "group": "Дом",
+    "price_rub": "2450.00",
+    "available": 23,
+    "enabled": true
+  },
+  {
+    "product_id": 4,
+    "item_no": "SKU-004",
+    "title": "Наушники проводные",
+    "group": "Электроника",
+    "price_rub": "1790.00",
+    "available": 24,
+    "enabled": true
+  },
+  {
+    "product_id": 5,
+    "item_no": "SKU-005",
+    "title": "Мышь компьютерная",
+    "group": "Электроника",
+    "price_rub": "990.00",
+    "available": 25,
+    "enabled": true
+  },
+  {
+    "product_id": 6,
+    "item_no": "SKU-006",
+    "title": "Клавиатура компактная",
+    "group": "Электроника",
+    "price_rub": "3290.00",
+    "available": 26,
+    "enabled": true
+  },
+  {
+    "product_id": 7,
+    "item_no": "SKU-007",
+    "title": "Зарядное устройство",
+    "group": "Электроника",
+    "price_rub": "1490.00",
+    "available": 27,
+    "enabled": true
+  },
+  {
+    "product_id": 8,
+    "item_no": "SKU-008",
+    "title": "Книга о данных",
+    "group": "Книги",
+    "price_rub": "1150.00",
+    "available": 28,
+    "enabled": true
+  },
+  {
+    "product_id": 9,
+    "item_no": "SKU-009",
+    "title": "Атлас природы",
+    "group": "Книги",
+    "price_rub": "780.00",
+    "available": 29,
+    "enabled": true
+  },
+  {
+    "product_id": 10,
+    "item_no": "SKU-010",
+    "title": "Блокнот",
+    "group": "Книги",
+    "price_rub": "350.00",
+    "available": 30,
+    "enabled": true
+  },
+  {
+    "product_id": 11,
+    "item_no": "SKU-011",
+    "title": "Коврик для йоги",
+    "group": "Спорт",
+    "price_rub": "2100.00",
+    "available": 31,
+    "enabled": true
+  },
+  {
+    "product_id": 12,
+    "item_no": "SKU-012",
+    "title": "Бутылка для воды",
+    "group": "Спорт",
+    "price_rub": "620.00",
+    "available": 32,
+    "enabled": true
+  },
+  {
+    "product_id": 13,
+    "item_no": "SKU-013",
+    "title": "Скакалка",
+    "group": "Спорт",
+    "price_rub": "540.00",
+    "available": 33,
+    "enabled": true
+  },
+  {
+    "product_id": 14,
+    "item_no": "SKU-014",
+    "title": "Фонарик",
+    "group": "Дом",
+    "price_rub": "680.00",
+    "available": 34,
+    "enabled": true
+  },
+  {
+    "product_id": 15,
+    "item_no": "SKU-015",
+    "title": "Внешний аккумулятор",
+    "group": "Электроника",
+    "price_rub": "2990.00",
+    "available": 35,
+    "enabled": true
+  },
+  {
+    "product_id": 16,
+    "item_no": "SKU-016",
+    "title": "Ежедневник",
+    "group": "Книги",
+    "price_rub": "990.00",
+    "available": 36,
+    "enabled": true
+  },
+  {
+    "product_id": 9001,
+    "item_no": "",
+    "title": "",
+    "group": "Техника",
+    "price_rub": "10.00",
+    "available": 1,
+    "enabled": true
+  },
+  {
+    "product_id": 9002,
+    "item_no": "BAD-PRICE",
+    "title": "Тестовый товар",
+    "group": "Техника",
+    "price_rub": "-10.00",
+    "available": 1,
+    "enabled": true
+  }
+]

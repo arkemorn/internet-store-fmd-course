@@ -1,0 +1,4 @@
+rows=50000; repeats=7; result_rows=9
+Без индекса: median_ms=1.2477; plan=SCAN bench_orders; USE TEMP B-TREE FOR ORDER BY
+С индексом: median_ms=0.0071; plan=SEARCH bench_orders USING INDEX idx_bench_customer_date (customer_id=? AND ordered_at>? AND ordered_at<?)
+Результаты запроса до и после индекса совпадают.

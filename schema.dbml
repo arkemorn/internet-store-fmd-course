@@ -1,0 +1,106 @@
+Project internet_store {
+  database_type: 'SQLite'
+  Note: 'Заказы интернет-магазина. Денежные значения хранятся в целых копейках.'
+}
+
+Table customers {
+  customer_id integer [pk, increment]
+  source_customer_key text [not null, unique]
+  full_name text [not null]
+  email text [unique, note: 'Допускает NULL; уникальность действует для непустых значений.']
+  region text
+  created_at text [not null]
+}
+
+Table categories {
+  category_id integer [pk, increment]
+  name text [not null, unique]
+}
+
+Table products {
+  product_id integer [pk, increment]
+  sku text [not null, unique]
+  name text [not null]
+  category_id integer [not null]
+  price_cents integer [not null, note: 'CHECK price_cents >= 0']
+  stock_qty integer [not null, default: 0, note: 'CHECK stock_qty >= 0']
+  active integer [not null, default: 1, note: 'CHECK active IN (0, 1)']
+}
+
+Table orders {
+  order_id integer [pk, increment]
+  order_no text [not null, unique]
+  customer_id integer [not null]
+  ordered_at text [not null]
+  status text [not null, note: 'new, paid, processing, shipped, delivered, cancelled']
+  shipping_region text
+  shipping_cents integer [not null, default: 0]
+  total_cents integer [not null]
+  canceled_at text
+
+  indexes {
+    (customer_id, ordered_at) [name: 'idx_orders_customer_date']
+    (status, ordered_at) [name: 'idx_orders_status_date']
+  }
+}
+
+Table order_items {
+  item_id integer [pk, increment]
+  order_id integer [not null]
+  product_id integer [not null]
+  quantity integer [not null, note: 'CHECK quantity > 0']
+  unit_price_cents integer [not null]
+  discount_cents integer [not null, default: 0]
+  line_total_cents integer [note: 'Вычисляемое поле SQLite: quantity * unit_price_cents - discount_cents']
+
+  indexes {
+    (order_id, product_id) [unique]
+    (product_id)
+  }
+}
+
+Table payments {
+  payment_id integer [pk, increment]
+  order_id integer [not null]
+  provider text [not null]
+  external_payment_id text [not null]
+  amount_cents integer [not null, note: 'CHECK amount_cents > 0']
+  status text [not null, note: 'pending, succeeded, failed, refunded']
+  paid_at text
+
+  indexes {
+    (provider, external_payment_id) [unique]
+  }
+}
+
+Table shipments {
+  shipment_id integer [pk, increment]
+  order_id integer [not null, unique]
+  carrier text [not null]
+  tracking_no text [unique]
+  status text [not null, note: 'created, in_transit, delivered, cancelled']
+  shipped_at text
+  delivered_at text
+}
+
+Table order_status_history {
+  event_id integer [pk, increment]
+  order_id integer [not null]
+  old_status text
+  new_status text [not null]
+  changed_at text [not null]
+  actor text [not null]
+  reason text
+
+  indexes {
+    (order_id, changed_at) [name: 'idx_history_order_time']
+  }
+}
+
+Ref: products.category_id > categories.category_id
+Ref: orders.customer_id > customers.customer_id
+Ref: order_items.order_id > orders.order_id
+Ref: order_items.product_id > products.product_id
+Ref: payments.order_id > orders.order_id
+Ref: shipments.order_id - orders.order_id
+Ref: order_status_history.order_id > orders.order_id

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.sqlite3-shm
+*.sqlite3-wal
+
+# Temporary or verification databases
+demo.sqlite3
+verify*.sqlite3
+console_check.sqlite3
+
+# Python test/cache artifacts
+.coverage
+.pytest_cache/
