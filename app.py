@@ -247,7 +247,7 @@ def command_set_status(args):
                 "VALUES(?,?,?,?,?,?)",
                 (order["order_id"], old_status, args.status, now, args.actor, args.reason),
             )
-        print(f"Статус заказа {args.order_no}: {old_status} → {args.status}.")
+        print(f"Статус заказа {args.order_no}: {old_status} -> {args.status}.")
     except sqlite3.IntegrityError as error:
         print(f"Изменение не сохранено: {error}")
 
