@@ -16,10 +16,21 @@ ROOT = Path(__file__).resolve().parent
 
 
 class DatabaseTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.baseline = tempfile.TemporaryDirectory()
+        cls.baseline_path = Path(cls.baseline.name) / "baseline.sqlite3"
+        with redirect_stdout(StringIO()):
+            initialize_if_missing(cls.baseline_path)
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.baseline.cleanup()
+
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
         self.path = Path(self.temp.name) / "test.sqlite3"
-        shutil.copy2(ROOT / "store.sqlite3", self.path)
+        shutil.copy2(self.baseline_path, self.path)
         self.db = sqlite3.connect(self.path)
         self.db.row_factory = sqlite3.Row
         self.db.execute("PRAGMA foreign_keys=ON")
