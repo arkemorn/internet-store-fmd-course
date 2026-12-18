@@ -1,5 +1,6 @@
 PRAGMA foreign_keys = ON;
 
+-- Справочники покупателей, категорий и товаров.
 CREATE TABLE IF NOT EXISTS customers (
     customer_id       INTEGER PRIMARY KEY,
     source_customer_key TEXT NOT NULL UNIQUE,
@@ -24,6 +25,7 @@ CREATE TABLE IF NOT EXISTS products (
     active      INTEGER NOT NULL DEFAULT 1 CHECK (active IN (0, 1))
 );
 
+-- Заказы и их позиции. Цена в позиции сохраняется на момент заказа.
 CREATE TABLE IF NOT EXISTS orders (
     order_id         INTEGER PRIMARY KEY,
     order_no         TEXT NOT NULL UNIQUE,
@@ -50,6 +52,7 @@ CREATE TABLE IF NOT EXISTS order_items (
     UNIQUE (order_id, product_id)
 );
 
+-- Платежи, отправления и история изменений статуса.
 CREATE TABLE IF NOT EXISTS payments (
     payment_id          INTEGER PRIMARY KEY,
     order_id            INTEGER NOT NULL REFERENCES orders(order_id) ON DELETE RESTRICT,
@@ -82,6 +85,7 @@ CREATE TABLE IF NOT EXISTS order_status_history (
     reason        TEXT
 );
 
+-- Индексы для поиска заказов и связанных записей.
 CREATE INDEX IF NOT EXISTS idx_orders_customer_date ON orders(customer_id, ordered_at);
 CREATE INDEX IF NOT EXISTS idx_orders_status_date ON orders(status, ordered_at);
 CREATE INDEX IF NOT EXISTS idx_items_product ON order_items(product_id);

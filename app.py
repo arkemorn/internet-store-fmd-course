@@ -10,6 +10,7 @@ from pathlib import Path
 from data_exchange import export_orders_json, import_orders_json, import_sources
 from benchmark import run_benchmark
 
+# Пути к файлам проекта и статусы, разрешённые для заказа.
 ROOT = Path(__file__).resolve().parent
 DB = ROOT / "store.sqlite3"
 STATUSES = ("new", "paid", "processing", "shipped", "delivered", "cancelled")
@@ -24,6 +25,7 @@ ALLOWED_STATUS_CHANGES = {
 
 
 def connect(path=DB):
+    # Включаем проверку внешних ключей для каждого подключения.
     connection = sqlite3.connect(path)
     connection.row_factory = sqlite3.Row
     connection.execute("PRAGMA foreign_keys=ON")
@@ -31,6 +33,7 @@ def connect(path=DB):
 
 
 def initialize_if_missing(path=DB):
+    # Создаём базу только при первом запуске и загружаем учебные данные.
     if path.exists():
         return
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -52,6 +55,7 @@ def money(value):
 
 
 def parse_money(value):
+    # Переводим рубли в целые копейки без ошибок округления.
     try:
         amount = Decimal(value)
         cents = amount * 100
@@ -69,6 +73,7 @@ def print_table(headers, rows):
         print(" | ".join("—" if value is None else str(value) for value in row))
 
 
+# Команды просмотра каталога, покупателей и заказов.
 def command_products(args):
     with connect(args.db) as db:
         rows = db.execute(
@@ -112,6 +117,7 @@ def command_orders(args):
 
 
 def command_order(args):
+    # Карточка заказа и его позиции загружаются отдельными запросами.
     with connect(args.db) as db:
         order = db.execute(
             "SELECT o.*,c.full_name FROM orders o JOIN customers c ON c.customer_id=o.customer_id "
@@ -170,6 +176,7 @@ def command_new_order(args):
     items = parse_items(args.items)
     now = datetime.now().astimezone().isoformat(timespec="seconds")
     try:
+        # Заказ, позиции, остатки и история сохраняются одной транзакцией.
         with connect(args.db) as db:
             customer = db.execute(
                 "SELECT customer_id FROM customers WHERE customer_id=?", (args.customer,)
@@ -178,6 +185,7 @@ def command_new_order(args):
                 print("Покупатель с таким ID не найден. Посмотрите список командой customers.")
                 return
 
+            # Проверяем товары и считаем итог до записи заказа.
             prepared = []
             total = args.shipping
             for product_id, quantity in items:
@@ -201,6 +209,7 @@ def command_new_order(args):
                 "VALUES(?,?,?,?,?,?,?,?)",
                 (next_id, order_no, args.customer, now, "new", args.region, args.shipping, total),
             )
+            # Списываем остатки только при достаточном количестве.
             for product_id, quantity, price in prepared:
                 db.execute(
                     "INSERT INTO order_items(order_id,product_id,quantity,unit_price_cents) VALUES(?,?,?,?)",
@@ -233,6 +242,7 @@ def command_set_status(args):
                 print("Заказ не найден.")
                 return
             old_status = order["status"]
+            # Проверяем переход перед обновлением статуса и записью истории.
             if args.status not in ALLOWED_STATUS_CHANGES[old_status]:
                 allowed = ", ".join(sorted(ALLOWED_STATUS_CHANGES[old_status])) or "нет (статус завершён)"
                 print(f"Нельзя изменить {old_status} на {args.status}. Допустимые статусы: {allowed}.")
@@ -253,6 +263,7 @@ def command_set_status(args):
 
 
 def command_summary(args):
+    # Считаем продажи только по статусам, принятым в модели.
     with connect(args.db) as db:
         row = db.execute(
             "SELECT COUNT(*) AS order_count, "
@@ -270,6 +281,7 @@ def command_init(args):
 
 
 def command_import_data(args):
+    # Импорт выполняется в data_exchange.py.
     with connect(args.db) as db:
         result = import_sources(db, ROOT / "data", ROOT / "results" / "import_errors.txt")
     print(
@@ -281,6 +293,7 @@ def command_import_data(args):
 
 
 def command_export_json(args):
+    # Выгружаем заказы вместе со связанными записями.
     with connect(args.db) as db:
         count = export_orders_json(db, args.output, args.limit)
     print(f"Выгружено заказов: {count}. Файл: {args.output}")
@@ -293,11 +306,13 @@ def command_import_json(args):
 
 
 def command_benchmark(args):
+    # Замеры выполняются отдельно в benchmark.py.
     result = run_benchmark(args.rows, 7, ROOT / "results" / "index_benchmark.txt")
     print(result["text"], end="")
 
 
 def build_parser():
+    # Здесь перечислены команды и их параметры для консоли.
     parser = argparse.ArgumentParser(
         description="Консольное управление заказами интернет-магазина",
         epilog="Пример создания: python app.py new-order --customer 3 --items 2:1,5:2 --region Москва --shipping 199.90",
@@ -352,6 +367,7 @@ def build_parser():
 
 
 def main(argv=None):
+    # Разбираем аргументы и запускаем выбранную команду.
     parser = build_parser()
     args = parser.parse_args(argv)
     if args.command == "orders" and args.limit < 1:

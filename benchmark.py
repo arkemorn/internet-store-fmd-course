@@ -7,6 +7,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 
+# Один и тот же запрос используется до и после создания индекса.
 QUERY = (
     "SELECT order_id,ordered_at,total_cents FROM bench_orders "
     "WHERE customer_id=? AND ordered_at>=? AND ordered_at<? "
@@ -20,6 +21,7 @@ def run_benchmark(row_count=50_000, repeats=7, output_path=None):
         raise ValueError("Число строк и повторов должно быть положительным")
     db = sqlite3.connect(":memory:")
     db.execute("CREATE TABLE bench_orders(order_id INTEGER PRIMARY KEY,customer_id INTEGER NOT NULL,ordered_at TEXT NOT NULL,total_cents INTEGER NOT NULL)")
+    # Генерируем отдельные данные для эксперимента в памяти.
     start = date(2026, 1, 1)
     records = []
     for order_id in range(1, row_count + 1):
@@ -29,6 +31,7 @@ def run_benchmark(row_count=50_000, repeats=7, output_path=None):
         records.append((order_id, customer_id, ordered_at, (order_id * 173) % 250_000))
     db.executemany("INSERT INTO bench_orders VALUES(?,?,?,?)", records)
 
+    # Сначала прогрев, затем замеры и медиана времени.
     def measure():
         warmup = db.execute(QUERY, PARAMETERS).fetchall()
         timings = []
@@ -40,6 +43,7 @@ def run_benchmark(row_count=50_000, repeats=7, output_path=None):
         plan = "; ".join(str(row[3]) for row in db.execute("EXPLAIN QUERY PLAN " + QUERY, PARAMETERS))
         return result, statistics.median(timings), plan
 
+    # Сравниваем планы и результаты до и после индекса.
     before_rows, before_ms, before_plan = measure()
     db.execute("CREATE INDEX idx_bench_customer_date ON bench_orders(customer_id,ordered_at)")
     after_rows, after_ms, after_plan = measure()

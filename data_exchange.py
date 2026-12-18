@@ -17,6 +17,7 @@ def import_sources(db, data_dir, error_path):
     errors = []
     counts = {"customers": 0, "products": 0}
 
+    # Отдельная точка сохранения позволяет пропустить ошибочную запись.
     def run_row(source, line_no, key, operation):
         savepoint = "source_row"
         db.execute(f"SAVEPOINT {savepoint}")
@@ -29,6 +30,7 @@ def import_sources(db, data_dir, error_path):
             db.execute(f"RELEASE {savepoint}")
             errors.append(f"{source}; запись {line_no}; ключ={key or '—'}; {error}")
 
+    # Покупатели поступают из CSV. По коду покупателя обновляем существующую запись.
     with (data_dir / "customers.csv").open(encoding="utf-8-sig", newline="") as stream:
         for line_no, row in enumerate(csv.DictReader(stream), start=2):
             key = (row.get("customer_code") or "").strip()
@@ -51,6 +53,7 @@ def import_sources(db, data_dir, error_path):
 
             run_row("customers", line_no, key, insert_customer)
 
+    # Каталог поступает из JSON. Категорию ищем по названию или добавляем.
     try:
         products = json.loads((data_dir / "products.json").read_text(encoding="utf-8"))
         if not isinstance(products, list):
@@ -87,6 +90,7 @@ def import_sources(db, data_dir, error_path):
 
         run_row("products", line_no, key, insert_product)
 
+    # Записываем причины пропуска строк в журнал.
     error_path = Path(error_path)
     error_path.parent.mkdir(parents=True, exist_ok=True)
     error_path.write_text("\n".join(errors) + ("\n" if errors else ""), encoding="utf-8")
@@ -100,6 +104,7 @@ def export_orders_json(db, output_path, limit=None):
     if limit is not None:
         sql += " LIMIT ?"
         parameters = (limit,)
+    # Собираем позиции, платежи, отправление и историю каждого заказа.
     orders = []
     for order_row in db.execute(sql, parameters):
         order = dict(order_row)
@@ -146,6 +151,7 @@ def import_orders_json(db, input_path):
         "status=excluded.status,shipping_region=excluded.shipping_region,shipping_cents=excluded.shipping_cents,"
         "total_cents=excluded.total_cents,canceled_at=excluded.canceled_at"
     )
+    # Восстанавливаем связанные записи в одной транзакции.
     with db:
         for order in payload["orders"]:
             db.execute(order_sql, tuple(order[key] for key in (

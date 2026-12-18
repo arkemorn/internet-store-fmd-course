@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parent
 
 
 class DatabaseTests(unittest.TestCase):
+    # Все проверки начинают с чистой базы и работают с отдельной копией.
     @classmethod
     def setUpClass(cls):
         cls.baseline = tempfile.TemporaryDirectory()
@@ -108,6 +109,7 @@ class DatabaseTests(unittest.TestCase):
         second = self.db.execute(sql).fetchall()
         self.assertEqual(first, second)
 
+    # Проверки аналитики и обмена данными.
     def test_analytic_fact_count_matches_orders(self):
         order_count = self.db.execute("SELECT count(*) FROM orders").fetchone()[0]
         fact_count = self.db.execute("SELECT count(*) FROM fact_orders").fetchone()[0]
@@ -173,6 +175,7 @@ class DatabaseTests(unittest.TestCase):
         self.assertEqual(fresh.execute("PRAGMA foreign_key_check").fetchall(), [])
         fresh.close()
 
+    # Проверяем индекс и подготовку учебных SQL-запросов.
     def test_index_experiment_keeps_same_rows_and_uses_index(self):
         result = run_benchmark(row_count=10_000, repeats=3)
         self.assertTrue(result["same_results"])

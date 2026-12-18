@@ -1,5 +1,6 @@
 PRAGMA foreign_keys = ON;
 
+-- Измерения задают признаки для группировки заказов.
 CREATE TABLE IF NOT EXISTS dim_date (
     date_key   INTEGER PRIMARY KEY,
     full_date  TEXT NOT NULL UNIQUE,
